@@ -1,0 +1,100 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>About Me | Student Portfolio</title>
+
+
+  <style>
+    body {
+      margin: 0;
+      background: #fff8ee;
+      color: #361f28;
+      font: 1rem / 1.6 Arial, sans-serif;
+    }
+
+
+    /* Keep the section centered and put the photo beside the bio. */
+    .about {
+      display: grid;
+      grid-template-columns: 220px minmax(0, 1fr);
+      gap: 2rem;
+      align-items: start;
+      max-width: 800px;
+      margin: 3rem auto;
+      padding: 0 1.5rem;
+    }
+
+
+    .photo-placeholder {
+      display: grid;
+      place-items: center;
+      width: 100%;
+      aspect-ratio: 1;
+      background: #eedce1;
+      color: #781f42;
+    }
+
+
+    h1, h2, a {
+      color: #781f42;
+    }
+
+
+    h1 {
+      margin-top: 0;
+    }
+
+
+    .social-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+
+
+    /* On smaller screens, stack the photo above the text. */
+    @media (max-width: 767px) {
+      .about {
+        grid-template-columns: 1fr;
+        margin: 1.5rem auto;
+      }
+
+
+      .photo-placeholder {
+        max-width: 220px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <section class="about" aria-labelledby="name">
+      <div class="photo-placeholder">Profile photo</div>
+
+
+      <div>
+        <h1 id="name">Your Name</h1>
+        <p>Write a few sentences about what you study, what you enjoy creating,
+          and what kind of work you want to do.</p>
+
+
+        <h2>Skills</h2>
+        <ul>
+          <li>HTML and CSS</li>
+          <li>Graphic design</li>
+          <li>Social media marketing</li>
+        </ul>
+
+
+        <h2>Find me online</h2>
+        <nav class="social-links" aria-label="Social links">
+          <a href="#"><span aria-hidden="true">◎</span> Instagram</a>
+          <a href="#"><span aria-hidden="true">⌘</span> GitHub</a>
+        </nav>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
