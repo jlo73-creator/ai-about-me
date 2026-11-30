@@ -1,0 +1,8 @@
+1. AI tool: ChatGBT.
+2. Initial prompt: We started with a prompt asking for a responsive About Me section in one HTML file, using only HTML and CSS, 
+with a cream and burgundy color scheme. Paste the full prompt from Step 1 if you used it as written.
+3. Number of prompts: I used about 2 prompts to generate the starter page and get help with editing and testing it.
+4. Design changes: I changed the background to soft pink, switched the headings to Georgia, and added a rounded 
+burgundy border around the picture.
+5. What I learned: I learned that the href in the HTML link controls where it goes. I replaced the '#' placeholders with my
+instagram and Github profile URLs.
